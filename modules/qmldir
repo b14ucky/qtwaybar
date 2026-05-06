@@ -1,0 +1,10 @@
+singleton Globals 1.0 Globals.qml
+Workspaces 1.0 Workspaces.qml
+Updates 1.0 Updates.qml
+Hypridle 1.0 Hypridle.qml
+Battery 1.0 Battery.qml
+Cpu 1.0 Cpu.qml
+Volume 1.0 Volume.qml
+Clock 1.0 Clock.qml
+NetworkBluetooth 1.0 NetworkBluetooth.qml
+Spotify 1.0 Spotify.qml
