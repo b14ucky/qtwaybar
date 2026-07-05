@@ -71,6 +71,7 @@ ShellRoot {
             Volume {
                 id: volumeRoot
                 targetHeight: workspacesContainer.height
+                rightOffset: 10 + 5 + networkBluetooth.width + 10 + hypridle.width + 5 + battery.width + 5 + cpu.width + 5 + 10
             }
 
             // --- NETWORK / BLUETOOTH ---
